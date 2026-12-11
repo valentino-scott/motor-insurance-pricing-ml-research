@@ -1,0 +1,26 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+insurance-shiny-env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local settings, credentials, and deployment records
+.env
+.env.*
+!.env.example
+.aws/
+rsconnect-python/
+rsconnect/
+.vscode/
+.idea/
+.DS_Store
+
+# Local research inputs. The two IRA aggregate CSV files belong in the repo.
+Insurance_Industry_Annual_Report_2023.pdf
+Kenyan_Motor_Insurance_2023_2024.csv
+freMTPL2freq.csv
